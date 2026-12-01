@@ -19,6 +19,12 @@ DeepSeek Harness 的右侧栏「进程与启动项」面板：按应用看清 Wi
 - 平台：仅 Windows 10/11；其它系统会以「平台不支持」拒绝安装。
 - 隐私：采集只写在本机工作区的 `process-reports/`；「AI 解读」只在点击时发一次只读事实请求。
 
+## 截图
+
+![进程与启动项面板](https://raw.githubusercontent.com/Uni-h/dsh-process-manager/main/docs/panel.png)
+
+右侧栏「进程与启动项」面板：按应用分组展示进程、内存与 CPU，切换「开机启动」页签可查看并禁用 Run 项、启动文件夹、计划任务和服务。
+
 ## 打开方式
 
 - 右侧栏 tab：标题「进程与启动项」。安装后首次会尝试自动打开一次。
