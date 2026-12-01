@@ -1,0 +1,4 @@
+- insert:
+    - id: process-manager
+      name: '@unihc/dsh-process-manager'
+      config: {}

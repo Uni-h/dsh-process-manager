@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Processes and startup",
+    "description": "A persistent right-sidebar panel for Windows processes and startup entries: running processes grouped by app with a plain-language purpose, publisher, path, hosted services and matching startup entries, plus registry Run keys, Startup-folder shortcuts, logon/boot scheduled tasks and automatic services with their enabled and running state. Stopping a process or changing an entry always asks the user in the panel; disabling an entry uses the same reversible StartupApproved flag as Task Manager and asks for UAC when Windows requires it. Windows 10/11 only. Sampling is read-only and the snapshot is written to process-reports/ in the workspace; clicking “Explain with AI” sends one read-only fact request to the configured model. UWP startup tasks, Windows-owned tasks/services and kernel drivers stay read-only.",
+    "detail": "docs/DETAIL.md"
+  }
+}
