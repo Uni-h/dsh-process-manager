@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-process-manager',
+  id: '@unihc/dsh-process-manager',
   factory(require) {
     const React = require('react')
     const h = React.createElement

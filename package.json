@@ -1,6 +1,6 @@
 {
   "name": "@unihc/dsh-process-manager",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "module",
   "description": "Processes and startup entries for DeepSeek Harness: identify every Windows process by app and purpose, list Run keys, startup folders, logon tasks and auto services, and stop or toggle them with explicit user confirmation.",
   "license": "MIT",
